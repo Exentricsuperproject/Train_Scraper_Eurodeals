@@ -46,41 +46,41 @@
             "origin": "Amsterdam Centraal",
             "destination": "Antwerp, Belgium",
             "price": 33,
-            "date": "Jan 01 - Jan 03",
+            "date": "Jan 08 - Jan 10",
             "operator": "Eurocity Direct",
-            "link": "https://www.nsinternational.com/en/search?from=NLAMS&to=BEANT&outboundDate=2027-01-01&returnDate=2027-01-03&pax=1"
+            "link": "https://www.nsinternational.com/en/search?from=NLAMS&to=BEANT&outboundDate=2027-01-08&returnDate=2027-01-10&pax=1"
         },
         {
             "origin": "Amsterdam Centraal",
             "destination": "Brussels, Belgium",
             "price": 33,
-            "date": "Jan 01 - Jan 03",
+            "date": "Jan 08 - Jan 10",
             "operator": "Eurostar / Eurocity Direct",
-            "link": "https://www.nsinternational.com/en/search?from=NLAMS&to=BRUSSEL&outboundDate=2027-01-01&returnDate=2027-01-03&pax=1"
+            "link": "https://www.nsinternational.com/en/search?from=NLAMS&to=BRUSSEL&outboundDate=2027-01-08&returnDate=2027-01-10&pax=1"
         },
         {
             "origin": "Amsterdam Centraal",
             "destination": "Paris, France",
             "price": 60,
-            "date": "Jan 01 - Jan 03",
+            "date": "Jan 08 - Jan 10",
             "operator": "Eurostar",
-            "link": "https://www.nsinternational.com/en/search?from=NLAMS&to=PARIS&outboundDate=2027-01-01&returnDate=2027-01-03&pax=1"
+            "link": "https://www.nsinternational.com/en/search?from=NLAMS&to=PARIS&outboundDate=2027-01-08&returnDate=2027-01-10&pax=1"
         },
         {
             "origin": "Amsterdam Centraal",
             "destination": "Cologne, Germany",
             "price": 45,
-            "date": "Jan 01 - Jan 03",
+            "date": "Jan 08 - Jan 10",
             "operator": "ICE International",
-            "link": "https://www.nsinternational.com/en/search?from=NLAMS&to=COLOGNE&outboundDate=2027-01-01&returnDate=2027-01-03&pax=1"
+            "link": "https://www.nsinternational.com/en/search?from=NLAMS&to=COLOGNE&outboundDate=2027-01-08&returnDate=2027-01-10&pax=1"
         },
         {
             "origin": "Amsterdam Centraal",
             "destination": "London, United Kingdom",
             "price": 60,
-            "date": "Jan 01 - Jan 03",
+            "date": "Jan 08 - Jan 10",
             "operator": "Eurostar",
-            "link": "https://www.nsinternational.com/en/search?from=NLAMS&to=LONDON&outboundDate=2027-01-01&returnDate=2027-01-03&pax=1"
+            "link": "https://www.nsinternational.com/en/search?from=NLAMS&to=LONDON&outboundDate=2027-01-08&returnDate=2027-01-10&pax=1"
         }
     ],
     "next_month": [
@@ -88,41 +88,41 @@
             "origin": "Amsterdam Centraal",
             "destination": "Antwerp, Belgium",
             "price": 28,
-            "date": "Jan 15 - Jan 17",
+            "date": "Jan 22 - Jan 24",
             "operator": "Eurocity Direct",
-            "link": "https://www.nsinternational.com/en/search?from=NLAMS&to=BEANT&outboundDate=2027-01-15&returnDate=2027-01-17&pax=1"
+            "link": "https://www.nsinternational.com/en/search?from=NLAMS&to=BEANT&outboundDate=2027-01-22&returnDate=2027-01-24&pax=1"
         },
         {
             "origin": "Amsterdam Centraal",
             "destination": "Brussels, Belgium",
             "price": 28,
-            "date": "Jan 15 - Jan 17",
+            "date": "Jan 22 - Jan 24",
             "operator": "Eurostar / Eurocity Direct",
-            "link": "https://www.nsinternational.com/en/search?from=NLAMS&to=BRUSSEL&outboundDate=2027-01-15&returnDate=2027-01-17&pax=1"
+            "link": "https://www.nsinternational.com/en/search?from=NLAMS&to=BRUSSEL&outboundDate=2027-01-22&returnDate=2027-01-24&pax=1"
         },
         {
             "origin": "Amsterdam Centraal",
             "destination": "Paris, France",
             "price": 50,
-            "date": "Jan 15 - Jan 17",
+            "date": "Jan 22 - Jan 24",
             "operator": "Eurostar",
-            "link": "https://www.nsinternational.com/en/search?from=NLAMS&to=PARIS&outboundDate=2027-01-15&returnDate=2027-01-17&pax=1"
+            "link": "https://www.nsinternational.com/en/search?from=NLAMS&to=PARIS&outboundDate=2027-01-22&returnDate=2027-01-24&pax=1"
         },
         {
             "origin": "Amsterdam Centraal",
             "destination": "Cologne, Germany",
             "price": 38,
-            "date": "Jan 15 - Jan 17",
+            "date": "Jan 22 - Jan 24",
             "operator": "ICE International",
-            "link": "https://www.nsinternational.com/en/search?from=NLAMS&to=COLOGNE&outboundDate=2027-01-15&returnDate=2027-01-17&pax=1"
+            "link": "https://www.nsinternational.com/en/search?from=NLAMS&to=COLOGNE&outboundDate=2027-01-22&returnDate=2027-01-24&pax=1"
         },
         {
             "origin": "Amsterdam Centraal",
             "destination": "London, United Kingdom",
             "price": 50,
-            "date": "Jan 15 - Jan 17",
+            "date": "Jan 22 - Jan 24",
             "operator": "Eurostar",
-            "link": "https://www.nsinternational.com/en/search?from=NLAMS&to=LONDON&outboundDate=2027-01-15&returnDate=2027-01-17&pax=1"
+            "link": "https://www.nsinternational.com/en/search?from=NLAMS&to=LONDON&outboundDate=2027-01-22&returnDate=2027-01-24&pax=1"
         }
     ]
 }
